@@ -31,7 +31,7 @@ Este guia descreve o processo de soldagem e ligação dos fios entre **baterias,
 
 ---
 
-## Chave Geral (Interruptor)
+ Chave Geral (Interruptor)
 Foi definido:  
 - **Comum (C)** → entrada principal.  
 - **Terminal 2 (T2)** → saída de controle.
