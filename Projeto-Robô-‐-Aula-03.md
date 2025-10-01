@@ -1,25 +1,52 @@
-Soldando os fios
+# Guia de Soldagem dos Fios
 
-o fio negativo de um dos suporte de bateria esta curto então usamos um extensor de fio, assim aumentando o tamanho do fio
-Foi colado na parte de cima da placa os sensores de fim de curso, um em cada canto
+Este guia descreve o processo de soldagem e ligação dos fios entre **baterias, motores, sensores de fim de curso** e a **chave geral**.
 
-Lado Esquerdo
-Soldando o fio positivo da bateria esquerdo no motor esquerdo
-Soldando um fio no motor esquerdo para soldar esse fio no "Comum" do sensor de fim de curso direito
-Estendendo o fio negativo da bateria esquerda, para soldar esse fio no Terminal 1 do sensor de fim de curso direito
+---
 
-Lado Direito
-Soldando o fio negativo da bateria direito no motor direito
-Soldando o fio do motor direito no "Comum" do sensor de fim de curso esquerdo
-Soldando o fio positivo da bateria direita no Terminal 2 sensor de fim de curso direito
+## Preparação Inicial
+- O **fio negativo** de um dos suportes de bateria estava curto → foi necessário usar um **extensor** para aumentar o comprimento.  
+- Os **sensores de fim de curso** foram colados na parte superior da placa, **um em cada canto**.  
 
+---
 
-Soldar um fio, juntando o Terminal 1 do sensor de fim de curso direito no Terminal 1 do sensor de fim de curso esquerdo, ou seja, Terminal 1 com Terminal 1
-Soldar um fio, juntando o Terminal 2 do sensor de fim de curso direito no Terminal 2 do sensor de fim de curso esquerdo, ou seja, Terminal 2 com Terminal 2
-Soldar um fio no positivo da bateria esquerda no negativo bateria direita 
+## Lado Esquerdo
+1. Soldar o **fio positivo da bateria esquerda** no **motor esquerdo**.  
+2. Soldar um **fio do motor esquerdo** até o **Comum (C)** do **sensor de fim de curso direito**.  
+3. Estender o **fio negativo da bateria esquerda** e soldar no **Terminal 1 (T1)** do **sensor de fim de curso direito**.  
 
+---
 
-Chave geral
-Nós definimos qual é o "comum" e o Terminal 2
-Soldar no Terminal 2 do interruptor um fio que ligue no negativo do motor direito
-Soldar outro fio no "Comum" do interruptor que ligue ele no "Comum" do sensor de fim de curso esquerdo, ou seja, comum no comum
+## Lado Direito
+1. Soldar o **fio negativo da bateria direita** no **motor direito**.  
+2. Soldar o **fio do motor direito** no **Comum (C)** do **sensor de fim de curso esquerdo**.  
+3. Soldar o **fio positivo da bateria direita** no **Terminal 2 (T2)** do **sensor de fim de curso direito**.  
+
+---
+
+## Conexões Entre Sensores
+- Soldar um fio ligando **T1 do sensor direito** com **T1 do sensor esquerdo**.  
+- Soldar um fio ligando **T2 do sensor direito** com **T2 do sensor esquerdo**.  
+- Soldar um fio unindo o **positivo da bateria esquerda** com o **negativo da bateria direita**.  
+
+---
+
+## Chave Geral (Interruptor)
+Foi definido:  
+- **Comum (C)** → entrada principal.  
+- **Terminal 2 (T2)** → saída de controle.
+
+Conexões:  
+1. Soldar um fio do **T2 da chave geral** até o **negativo do motor direito**.  
+2. Soldar outro fio do **Comum da chave geral** até o **Comum (C)** do **sensor de fim de curso esquerdo** (ou seja, **comum com comum**).  
+
+---
+
+## Resumo Final
+- Lado esquerdo → positivo da bateria no motor, negativo estendido até T1 do sensor direito.  
+- Lado direito → negativo da bateria no motor, positivo da bateria no T2 do sensor direito.  
+- Motores interligados aos **Comuns dos sensores opostos**.  
+- Sensores interligados entre si (**T1↔T1 e T2↔T2**).  
+- Baterias interligadas (**+ da esquerda com - da direita**).  
+- Chave geral controla o circuito ligando **motor direito** e **sensor esquerdo**.  
+
