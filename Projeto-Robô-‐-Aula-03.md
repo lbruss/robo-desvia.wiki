@@ -1,4 +1,4 @@
-# Guia de Soldagem dos Fios
+# Soldagem dos Fios
 
 Este guia descreve o processo de soldagem e ligação dos fios entre **baterias, motores, sensores de fim de curso** e a **chave geral**.
 
