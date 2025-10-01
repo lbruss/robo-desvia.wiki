@@ -4,27 +4,27 @@ Este guia descreve o processo de soldagem e ligação dos fios entre **baterias,
 
 ---
 
-## Preparação Inicial
+ Preparação Inicial
 - O **fio negativo** de um dos suportes de bateria estava curto → foi necessário usar um **extensor** para aumentar o comprimento.  
 - Os **sensores de fim de curso** foram colados na parte superior da placa, **um em cada canto**.  
 
 ---
 
-## Lado Esquerdo
+ Lado Esquerdo
 1. Soldar o **fio positivo da bateria esquerda** no **motor esquerdo**.  
 2. Soldar um **fio do motor esquerdo** até o **Comum (C)** do **sensor de fim de curso direito**.  
 3. Estender o **fio negativo da bateria esquerda** e soldar no **Terminal 1 (T1)** do **sensor de fim de curso direito**.  
 
 ---
 
-## Lado Direito
+ Lado Direito
 1. Soldar o **fio negativo da bateria direita** no **motor direito**.  
 2. Soldar o **fio do motor direito** no **Comum (C)** do **sensor de fim de curso esquerdo**.  
 3. Soldar o **fio positivo da bateria direita** no **Terminal 2 (T2)** do **sensor de fim de curso direito**.  
 
 ---
 
-## Conexões Entre Sensores
+ Conexões Entre Sensores
 - Soldar um fio ligando **T1 do sensor direito** com **T1 do sensor esquerdo**.  
 - Soldar um fio ligando **T2 do sensor direito** com **T2 do sensor esquerdo**.  
 - Soldar um fio unindo o **positivo da bateria esquerda** com o **negativo da bateria direita**.  
@@ -42,7 +42,7 @@ Conexões:
 
 ---
 
-## Resumo Final
+ Resumo Final
 - Lado esquerdo → positivo da bateria no motor, negativo estendido até T1 do sensor direito.  
 - Lado direito → negativo da bateria no motor, positivo da bateria no T2 do sensor direito.  
 - Motores interligados aos **Comuns dos sensores opostos**.  
