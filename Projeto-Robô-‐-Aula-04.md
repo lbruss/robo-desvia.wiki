@@ -38,7 +38,7 @@ O objetivo foi reorganizar tudo da maneira mais clara e funcional possível.
 
 ## Resultado Final
 
-Após os ajustes, o **Robô Desvia funcionou com sucesso**! 🚀  
+Após os ajustes, o **Robô Desvia funcionou com sucesso**!  
 O sistema de sensores e motores respondeu corretamente, permitindo que o carrinho desviasse de obstáculos.
 
 ---
