@@ -16,9 +16,15 @@ Materiais simulados
 
 ---
 
-Desafio
+Robô (Ver 1.0)
 
 <img width="1003" height="548" alt="Coisassss" src="https://github.com/user-attachments/assets/e9fe97c5-3464-4ce6-bb01-821486582285" />
+
+Versão atualizada do Robô (Ver 2.0)
+
+<img width="1092" height="521" alt="Captura de tela 2025-10-09 144025" src="https://github.com/user-attachments/assets/cb0db21a-10a1-4d3a-9899-585fdefd1698" />
+
+---
 
 Observações
 - O **sensor chave de fim de curso** não está disponível no Tinkercad.  
