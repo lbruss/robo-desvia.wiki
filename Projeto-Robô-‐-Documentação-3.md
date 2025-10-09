@@ -1,5 +1,4 @@
-
-# Tentando finalizar o Robô Desvia
+# Robô Desvia Finalizado
 
 Durante a montagem final, foi necessário **refazer toda a fiação** do carrinho, pois os fios estavam conectados de forma incorreta.  
 O objetivo foi reorganizar tudo da maneira mais clara e funcional possível.
